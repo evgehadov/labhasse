@@ -1,0 +1,10 @@
+digraph Hasse {
+  rankdir=BT;
+  node [shape=circle];
+  n0 [label="1"];
+  // Extreme characteristics:
+  // Minimal elements: [1]
+  // Maximal elements: [1]
+  // Height: 1
+  // Width: 1
+}
